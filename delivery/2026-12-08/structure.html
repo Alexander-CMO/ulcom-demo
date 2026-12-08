@@ -24,6 +24,7 @@ svg text{font-family:system-ui,sans-serif;pointer-events:none}
 .block rect{fill:#fff;stroke:#c0cfdd}
 .block text{fill:#294764;font-size:15px}
 .node.root rect{fill:#dcecff;stroke:#376caa;stroke-width:2}
+.node.addition rect{fill:#fff0c2;stroke:#a67a24;stroke-width:2}
 .node.service rect{fill:#edfaf6;stroke:#65a896}
 .node:hover rect,.node:focus rect{stroke:#205dc2;stroke-width:3}
 .edge{fill:none;stroke:#627d9d;stroke-width:2;pointer-events:none}
@@ -36,7 +37,7 @@ svg text{font-family:system-ui,sans-serif;pointer-events:none}
 <body>
 <main class="layout">
 <header>
-  <div><a href="index.html">Комплект передачи</a><h1>Структура сайтов для согласования</h1></div>
+  <div><a href="index.html">Комплект передачи</a><h1>Полная структура сайтов для согласования</h1></div>
   <div class="controls" aria-label="Выбор сайта">
     <button type="button" data-site="ulm" aria-pressed="true">ЮЛ-ком Медиа</button>
     <button type="button" data-site="sk" aria-pressed="false">Связь Коннект</button>
@@ -62,7 +63,7 @@ svg text{font-family:system-ui,sans-serif;pointer-events:none}
   <g id="scene"></g>
 </svg>
 <footer class="legend">
-  <span id="canvas-help">Перетаскивайте холст. Колесо и +/− меняют масштаб. Стрелки на клавиатуре перемещают холст. Блоки уже видны под названиями страниц. Клик по названию открывает макет.</span>
+  <span id="canvas-help">Перетаскивайте холст. Колесо и +/− меняют масштаб. Стрелки на клавиатуре перемещают холст. Блоки уже видны под названиями страниц. Название страницы открывает макет или пример добавления.</span>
   <a id="notes" href="review.csv">Лист замечаний CSV</a>
 </footer>
 </main>
@@ -79,7 +80,7 @@ const sites = {
     title: 'ЮЛ-ком Медиа',
     home: 'ulcom-dna/light.html',
     description: 'Карта сети и сценарии подключения',
-    count: '11 страниц',
+    count: '16 страниц · 5 добавлений к основному макету',
     menu: [
       ['Операторам', ulmPage('operators')],
       ['Бизнесу', ulmPage('business')],
@@ -89,16 +90,27 @@ const sites = {
       ['Контакты', ulmPage('contacts')]
     ],
     groups: [
-      {title: 'Страницы о компании', items: [
+      {from: 0, items: [
+        ['Каналы связи', 'content-dna/ulm/ulcm-service-channels.html'],
+        ['IP-транзит', 'content-dna/ulm/ulcm-service-transit.html']
+      ]},
+      {from: 1, items: [
+        ['Интернет', 'content-dna/ulm/ulcm-service-internet.html'],
+        ['VPN', 'content-dna/ulm/ulcm-service-vpn.html']
+      ]},
+      {from: 'home', items: [
+        ['Возможности|подключения', ulmPage('capabilities')]
+      ]},
+      {from: 4, items: [
         ['Миссия', ulmPage('mission')],
         ['Документы', ulmPage('documents')],
         ['Вакансии', ulmPage('careers')]
       ]},
-      {title: 'Отдельная страница', source: 'home', items: [
-        ['Возможности|подключения', ulmPage('capabilities')]
+      {from: 5, items: [
+        ['Поддержка', 'content-dna/ulm/ulcm-page-support.html']
       ]}
     ],
-    note: ['Вопрос по структуре', 'Добавляем ли поддержку и четыре отдельные страницы услуг?', 'Эти пять страниц доступны в редакции для сравнения.']
+    note: ['Что добавлено в структуру', 'Четыре страницы услуг и отдельная страница поддержки.', 'Жёлтые карточки открывают примеры добавленных страниц.']
   },
   sk: {
     title: 'Связь Коннект',
@@ -123,7 +135,7 @@ const sites = {
       ['Обслуживание|и восстановление', skPage('obsluzhivanie')],
       ['Совместное|строительство', skPage('sovmestnoe-stroitelstvo')]
     ],
-    note: ['Вопрос по структуре', 'Оставляем ли отдельную страницу «География» в меню?', 'Расчёт маршрута расположен на главной.']
+    note: ['География и расчёт маршрута', '«География» показывает территорию работ. Расчёт маршрута расположен на главной.', 'В каталоге представлены все восемь направлений работ.']
   }
 };
 
@@ -427,6 +439,74 @@ const pageBlocks = {
       "Обсудим вашу задачу",
       "Подвал сайта"
     ]
+  },
+  "content-dna/ulm/ulcm-service-channels.html": {
+    "title": "Канал между вашими площадками",
+    "blocks": [
+      "Шапка и навигация",
+      "Первый экран · Канал между вашими площадками",
+      "Когда нужен канал",
+      "Что указать в запросе",
+      "От чего зависят условия",
+      "Что согласуем в предложении",
+      "Вопросы перед подключением",
+      "Обсудим подключение",
+      "Подвал сайта"
+    ]
+  },
+  "content-dna/ulm/ulcm-service-transit.html": {
+    "title": "Интернет для вашей сети",
+    "blocks": [
+      "Шапка и навигация",
+      "Первый экран · Интернет для вашей сети",
+      "Что обсудим с вашим инженером",
+      "Что указать в запросе",
+      "Проверка подключения",
+      "Условия эксплуатации",
+      "Вопросы перед подключением",
+      "Обсудим подключение",
+      "Подвал сайта"
+    ]
+  },
+  "content-dna/ulm/ulcm-service-internet.html": {
+    "title": "Интернет для вашего объекта",
+    "blocks": [
+      "Шапка и навигация",
+      "Первый экран · Интернет для вашего объекта",
+      "С чего начать",
+      "Что указать в запросе",
+      "Как проверяем адрес",
+      "Если интернет уже подключён",
+      "Вопросы перед подключением",
+      "Обсудим подключение",
+      "Подвал сайта"
+    ]
+  },
+  "content-dna/ulm/ulcm-service-vpn.html": {
+    "title": "Связь между офисами и филиалами",
+    "blocks": [
+      "Шапка и навигация",
+      "Первый экран · Связь между офисами и филиалами",
+      "Какие задачи решает сеть",
+      "Что указать в запросе",
+      "Как выбрать схему",
+      "Требования к защите",
+      "Вопросы перед подключением",
+      "Обсудим подключение",
+      "Подвал сайта"
+    ]
+  },
+  "content-dna/ulm/ulcm-page-support.html": {
+    "title": "Если возникла проблема со связью",
+    "blocks": [
+      "Шапка и навигация",
+      "Первый экран · Если возникла проблема со связью",
+      "Что сообщить",
+      "Нет контакта под рукой?",
+      "Что поможет разобраться",
+      "Нужна новая услуга?",
+      "Подвал сайта"
+    ]
   }
 };
 let selected = 'ulm';
@@ -490,7 +570,7 @@ function drawPage(page) {
   element('rect', {x:x-5, y:y-5, width:columnWidth+10, height:height+10, rx:10, fill:'#e9eff6'}, group);
 
   const anchor = element('a', {href:base+href, class:'node '+kind, target:'_blank', rel:'noopener',
-    'aria-label':'Открыть макет: ' + label.replaceAll('|',' ')}, group);
+    'aria-label':(kind === 'addition' ? 'Открыть пример страницы: ' : 'Открыть макет: ') + label.replaceAll('|',' ')}, group);
   element('rect', {x,y,width:columnWidth,height:52,rx:7}, anchor);
   const title = wrapped(label, 23);
   title.forEach((line,index) => fittedText(anchor,line,x+12,y+32+(index-(title.length-1)/2)*20,columnWidth-43));
@@ -532,7 +612,7 @@ function render() {
   const menu = data.menu.map((item,index) => makePage(item,48+(index+1)*columnStep,240));
   const childY = Math.max(...menu.map(page => page.y+page.height), home.y+home.height) + 126;
   const childItems = data.services || data.groups.flatMap(group => group.items);
-  const children = childItems.map((item,index) => makePage(item,48+index*columnStep,childY,'service'));
+  const children = childItems.map((item,index) => makePage(item,48+index*columnStep,childY,item[1].startsWith('content-dna/') ? 'addition' : 'service'));
   const allPages = [home,...menu,...children];
   const noteY = Math.max(...children.map(page => page.y+page.height)) + 54;
   bounds = {
@@ -555,12 +635,19 @@ function render() {
     edge('M '+center(catalog)+' '+(catalog.y+catalog.height)+' V '+(branchY-16));
     fan(center(catalog),branchY-16,branchY,children.map(page => [center(page),page.y]));
   } else {
-    heading('Дополнительные страницы',48,childY-76);
-    const company = menu[4];
-    const about = children.slice(0,3);
-    const capabilities = children[3];
-    fan(center(company),company.y+company.height,childY-49,about.map(page => [center(page),page.y]));
-    edge('M '+home.x+' '+(home.y+26)+' H 25 V '+(childY-23)+' H '+center(capabilities)+' V '+(childY-4),true);
+    heading('Страницы услуг, компании и поддержки',48,childY-105);
+    let offset = 0;
+    for (const [index, group] of data.groups.entries()) {
+      const destinations = children.slice(offset,offset+group.items.length).map(page => [center(page),page.y]);
+      offset += group.items.length;
+      const branchY = childY-84+index*14;
+      if (group.from === 'home') {
+        edge('M '+home.x+' '+(home.y+26)+' H 25 V '+branchY+' H '+destinations[0][0]+' V '+(childY-3),true);
+      } else {
+        const parent = menu[group.from];
+        fan(center(parent),parent.y+parent.height,branchY,destinations);
+      }
+    }
   }
 
   allPages.forEach(drawPage);

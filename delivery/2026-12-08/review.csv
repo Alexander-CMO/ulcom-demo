@@ -1,27 +1,32 @@
-﻿Сайт;Страница основного макета;URL;Решение / замечание по структуре;Приоритет;Ответственный
-ЮЛМ;Главная;https://alexander-cmo.github.io/ulcom-demo/ulcom-dna/light.html;;;
-Связь Коннект;Главная;https://alexander-cmo.github.io/ulcom-demo/svyaz-concepts/37-dna.html;;;
-ЮЛМ;Операторам;https://alexander-cmo.github.io/ulcom-demo/ulcom-dna/pages-light/ulcm-page-operators.html;;;
-ЮЛМ;Бизнесу;https://alexander-cmo.github.io/ulcom-demo/ulcom-dna/pages-light/ulcm-page-business.html;;;
-ЮЛМ;Сеть;https://alexander-cmo.github.io/ulcom-demo/ulcom-dna/pages-light/ulcm-page-network.html;;;
-ЮЛМ;Новости;https://alexander-cmo.github.io/ulcom-demo/ulcom-dna/pages-light/ulcm-page-news.html;;;
-ЮЛМ;О компании;https://alexander-cmo.github.io/ulcom-demo/ulcom-dna/pages-light/ulcm-page-about.html;;;
-ЮЛМ;Контакты;https://alexander-cmo.github.io/ulcom-demo/ulcom-dna/pages-light/ulcm-page-contacts.html;;;
-ЮЛМ;Возможности подключения;https://alexander-cmo.github.io/ulcom-demo/ulcom-dna/pages-light/ulcm-page-capabilities.html;;;
-ЮЛМ;Миссия;https://alexander-cmo.github.io/ulcom-demo/ulcom-dna/pages-light/ulcm-page-mission.html;;;
-ЮЛМ;Документы;https://alexander-cmo.github.io/ulcom-demo/ulcom-dna/pages-light/ulcm-page-documents.html;;;
-ЮЛМ;Вакансии;https://alexander-cmo.github.io/ulcom-demo/ulcom-dna/pages-light/ulcm-page-careers.html;;;
-Связь Коннект;Услуги;https://alexander-cmo.github.io/ulcom-demo/svyaz-concepts/37-pages/uslugi.html;;;
-Связь Коннект;Проекты;https://alexander-cmo.github.io/ulcom-demo/svyaz-concepts/37-pages/proekty.html;;;
-Связь Коннект;География;https://alexander-cmo.github.io/ulcom-demo/svyaz-concepts/37-pages/geografiya.html;;;
-Связь Коннект;О компании;https://alexander-cmo.github.io/ulcom-demo/svyaz-concepts/37-pages/o-kompanii.html;;;
-Связь Коннект;Документы;https://alexander-cmo.github.io/ulcom-demo/svyaz-concepts/37-pages/dokumenty.html;;;
-Связь Коннект;Контакты;https://alexander-cmo.github.io/ulcom-demo/svyaz-concepts/37-pages/kontakty.html;;;
-Связь Коннект;Проектирование и изыскания;https://alexander-cmo.github.io/ulcom-demo/svyaz-concepts/37-pages/proektirovanie.html;;;
-Связь Коннект;Строительство линий;https://alexander-cmo.github.io/ulcom-demo/svyaz-concepts/37-pages/stroitelstvo.html;;;
-Связь Коннект;Канализация и земляные работы;https://alexander-cmo.github.io/ulcom-demo/svyaz-concepts/37-pages/zemlyanye-raboty.html;;;
-Связь Коннект;Скрытые и бестраншейные переходы;https://alexander-cmo.github.io/ulcom-demo/svyaz-concepts/37-pages/perehody.html;;;
-Связь Коннект;Монтаж, наладка и измерения;https://alexander-cmo.github.io/ulcom-demo/svyaz-concepts/37-pages/montazh.html;;;
-Связь Коннект;Огнезащита кабелей;https://alexander-cmo.github.io/ulcom-demo/svyaz-concepts/37-pages/ognezashchita.html;;;
-Связь Коннект;Обслуживание и восстановление;https://alexander-cmo.github.io/ulcom-demo/svyaz-concepts/37-pages/obsluzhivanie.html;;;
-Связь Коннект;Совместное строительство;https://alexander-cmo.github.io/ulcom-demo/svyaz-concepts/37-pages/sovmestnoe-stroitelstvo.html;;;
+﻿Сайт;Страница;URL;Решение / замечание по структуре;Приоритет;Ответственный;Основа
+ЮЛМ;Главная;https://alexander-cmo.github.io/ulcom-demo/ulcom-dna/light.html;;;;Основной макет
+Связь Коннект;Главная;https://alexander-cmo.github.io/ulcom-demo/svyaz-concepts/37-dna.html;;;;Основной макет
+ЮЛМ;Операторам;https://alexander-cmo.github.io/ulcom-demo/ulcom-dna/pages-light/ulcm-page-operators.html;;;;Основной макет
+ЮЛМ;Бизнесу;https://alexander-cmo.github.io/ulcom-demo/ulcom-dna/pages-light/ulcm-page-business.html;;;;Основной макет
+ЮЛМ;Сеть;https://alexander-cmo.github.io/ulcom-demo/ulcom-dna/pages-light/ulcm-page-network.html;;;;Основной макет
+ЮЛМ;Новости;https://alexander-cmo.github.io/ulcom-demo/ulcom-dna/pages-light/ulcm-page-news.html;;;;Основной макет
+ЮЛМ;О компании;https://alexander-cmo.github.io/ulcom-demo/ulcom-dna/pages-light/ulcm-page-about.html;;;;Основной макет
+ЮЛМ;Контакты;https://alexander-cmo.github.io/ulcom-demo/ulcom-dna/pages-light/ulcm-page-contacts.html;;;;Основной макет
+ЮЛМ;Возможности подключения;https://alexander-cmo.github.io/ulcom-demo/ulcom-dna/pages-light/ulcm-page-capabilities.html;;;;Основной макет
+ЮЛМ;Миссия;https://alexander-cmo.github.io/ulcom-demo/ulcom-dna/pages-light/ulcm-page-mission.html;;;;Основной макет
+ЮЛМ;Документы;https://alexander-cmo.github.io/ulcom-demo/ulcom-dna/pages-light/ulcm-page-documents.html;;;;Основной макет
+ЮЛМ;Вакансии;https://alexander-cmo.github.io/ulcom-demo/ulcom-dna/pages-light/ulcm-page-careers.html;;;;Основной макет
+Связь Коннект;Услуги;https://alexander-cmo.github.io/ulcom-demo/svyaz-concepts/37-pages/uslugi.html;;;;Основной макет
+Связь Коннект;Проекты;https://alexander-cmo.github.io/ulcom-demo/svyaz-concepts/37-pages/proekty.html;;;;Основной макет
+Связь Коннект;География;https://alexander-cmo.github.io/ulcom-demo/svyaz-concepts/37-pages/geografiya.html;;;;Основной макет
+Связь Коннект;О компании;https://alexander-cmo.github.io/ulcom-demo/svyaz-concepts/37-pages/o-kompanii.html;;;;Основной макет
+Связь Коннект;Документы;https://alexander-cmo.github.io/ulcom-demo/svyaz-concepts/37-pages/dokumenty.html;;;;Основной макет
+Связь Коннект;Контакты;https://alexander-cmo.github.io/ulcom-demo/svyaz-concepts/37-pages/kontakty.html;;;;Основной макет
+Связь Коннект;Проектирование и изыскания;https://alexander-cmo.github.io/ulcom-demo/svyaz-concepts/37-pages/proektirovanie.html;;;;Основной макет
+Связь Коннект;Строительство линий;https://alexander-cmo.github.io/ulcom-demo/svyaz-concepts/37-pages/stroitelstvo.html;;;;Основной макет
+Связь Коннект;Канализация и земляные работы;https://alexander-cmo.github.io/ulcom-demo/svyaz-concepts/37-pages/zemlyanye-raboty.html;;;;Основной макет
+Связь Коннект;Скрытые и бестраншейные переходы;https://alexander-cmo.github.io/ulcom-demo/svyaz-concepts/37-pages/perehody.html;;;;Основной макет
+Связь Коннект;Монтаж, наладка и измерения;https://alexander-cmo.github.io/ulcom-demo/svyaz-concepts/37-pages/montazh.html;;;;Основной макет
+Связь Коннект;Огнезащита кабелей;https://alexander-cmo.github.io/ulcom-demo/svyaz-concepts/37-pages/ognezashchita.html;;;;Основной макет
+Связь Коннект;Обслуживание и восстановление;https://alexander-cmo.github.io/ulcom-demo/svyaz-concepts/37-pages/obsluzhivanie.html;;;;Основной макет
+Связь Коннект;Совместное строительство;https://alexander-cmo.github.io/ulcom-demo/svyaz-concepts/37-pages/sovmestnoe-stroitelstvo.html;;;;Основной макет
+ЮЛМ;Каналы связи;https://alexander-cmo.github.io/ulcom-demo/content-dna/ulm/ulcm-service-channels.html;;;;Добавление · пример страницы
+ЮЛМ;IP-транзит;https://alexander-cmo.github.io/ulcom-demo/content-dna/ulm/ulcm-service-transit.html;;;;Добавление · пример страницы
+ЮЛМ;Интернет;https://alexander-cmo.github.io/ulcom-demo/content-dna/ulm/ulcm-service-internet.html;;;;Добавление · пример страницы
+ЮЛМ;VPN;https://alexander-cmo.github.io/ulcom-demo/content-dna/ulm/ulcm-service-vpn.html;;;;Добавление · пример страницы
+ЮЛМ;Поддержка;https://alexander-cmo.github.io/ulcom-demo/content-dna/ulm/ulcm-page-support.html;;;;Добавление · пример страницы
