@@ -64,7 +64,6 @@ svg text{font-family:system-ui,sans-serif;pointer-events:none}
 </svg>
 <footer class="legend">
   <span id="canvas-help">Перетаскивайте холст. Колесо и +/− меняют масштаб. Стрелки на клавиатуре перемещают холст. Блоки уже видны под названиями страниц. Название страницы открывает макет или пример добавления.</span>
-  <a id="notes" href="review.csv">Лист замечаний CSV</a>
 </footer>
 </main>
 <script>
@@ -110,7 +109,6 @@ const sites = {
         ['Поддержка', 'content-dna/ulm/ulcm-page-support.html']
       ]}
     ],
-    note: ['Что добавлено в структуру', 'Четыре страницы услуг и отдельная страница поддержки.', 'Жёлтые карточки открывают примеры добавленных страниц.']
   },
   sk: {
     title: 'Связь Коннект',
@@ -135,7 +133,6 @@ const sites = {
       ['Обслуживание|и восстановление', skPage('obsluzhivanie')],
       ['Совместное|строительство', skPage('sovmestnoe-stroitelstvo')]
     ],
-    note: ['География и расчёт маршрута', '«География» показывает территорию работ. Расчёт маршрута расположен на главной.', 'В каталоге представлены все восемь направлений работ.']
   }
 };
 
@@ -614,10 +611,10 @@ function render() {
   const childItems = data.services || data.groups.flatMap(group => group.items);
   const children = childItems.map((item,index) => makePage(item,48+index*columnStep,childY,item[1].startsWith('content-dna/') ? 'addition' : 'service'));
   const allPages = [home,...menu,...children];
-  const noteY = Math.max(...children.map(page => page.y+page.height)) + 54;
+  const bottom = Math.max(...allPages.map(page => page.y+page.height));
   bounds = {
     width:Math.max(...allPages.map(page => page.x+columnWidth)) + 48,
-    height:noteY + 122
+    height:bottom + 54
   };
 
   text(scene,data.title,48,53,{fill:'#192941','font-size':34,'font-weight':750});
@@ -651,9 +648,7 @@ function render() {
   }
 
   allPages.forEach(drawPage);
-  element('rect',{x:48,y:noteY,width:690,height:86,rx:6,fill:'#fff2bf',stroke:'#c3a14e'});
-  data.note.forEach((line,index) => text(scene,line,64,noteY+22+index*23,
-    {fill:'#553f13','font-size':15,'font-weight':index ? 450 : 700}));
+
 }
 
 function paint() {
