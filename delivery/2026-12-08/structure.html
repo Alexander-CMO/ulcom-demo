@@ -1,67 +1,658 @@
 <!doctype html>
-<html lang="ru"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Структура сайтов для согласования</title>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Блок-схемы сайтов для согласования</title>
 <style>
-:root{color-scheme:light;--ink:#172c41;--line:#98aebd;--blue:#064675;--paper:#f0f3f5}
-*{box-sizing:border-box}body{margin:0;color:var(--ink);font:16px/1.5 system-ui,sans-serif;background:var(--paper)}
-main{max-width:1320px;margin:auto;padding:36px 24px 70px}
-h1,h2,h3,p{margin:0}h1{font-size:clamp(28px,5vw,47px);line-height:1.13;margin:14px 0}
-h2{font-size:clamp(24px,4vw,36px)}h3{font-size:16px;margin:12px 0}
-a{color:var(--blue);text-underline-offset:3px}nav{display:flex;flex-wrap:wrap;gap:14px 24px;margin:22px 0}
-.board{position:relative;margin:25px 0;padding:24px;border:1px solid #bbcbd6;border-radius:12px;background-color:#f8fafc;background-image:radial-gradient(#cbd8e1 1px,transparent 1px);background-size:18px 18px;scroll-margin-top:12px}
-.board header{margin-bottom:20px}.board header p{color:#405c72}.root{max-width:420px;margin:auto;position:relative}
-.root .node{background:#e8f4ff;border:2px solid #064675}.root:after,.branch:before{content:"";position:absolute;height:18px;width:2px;background:var(--line);left:50%}
-.branches{display:grid;grid-template-columns:1fr 1fr;gap:22px;position:relative;margin-top:18px}
-.branches:before{content:"";position:absolute;left:25%;right:25%;top:0;border-top:2px solid var(--line)}
-.branch{position:relative;padding-top:18px}.branch:before{top:0}.branch h3{margin:0 0 10px;padding:8px 12px;background:#dce7ef;border-radius:6px}
-.nodes{display:grid;gap:8px}.node{background:white;border:1px solid #bccfdd;border-radius:6px;padding:10px 12px;overflow-wrap:anywhere}
-.node a{font-weight:650}.node p{font-size:14px;margin-top:4px;color:#40566a}
-.flow{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
-.flow li{position:relative;background:#e8f4ff;padding:10px;border-radius:6px}
-.flow li+li:before{content:"→";position:absolute;left:-19px;color:var(--blue)}
-aside{background:#fff8df;border:1px dashed #9a7a22;padding:12px 16px;border-radius:8px;margin-top:20px}
-aside h3{margin:0 0 6px}.proposed{margin-top:12px;grid-template-columns:repeat(auto-fit,minmax(135px,1fr))}
-.proposal{border-style:dashed;border-color:#9a7a22}
-@media(max-width:620px){main{padding:24px 12px}.board{padding:16px}.branches,.flow{display:block}.branch{padding-top:12px}.branches:before,.root:after,.branch:before,.flow li+li:before{display:none}.flow li{margin:5px 0}}
-@media print{body{background:white}main{padding:0}nav{display:none}.board{background:white}.node,aside{break-inside:avoid}#sk{break-before:page}}
-</style></head>
-<body><main>
-<a href="index.html">К комплекту передачи</a>
-<h1>Структура сайтов для согласования</h1>
-<p>На доске показаны страницы основных макетов, пути к заявке и вопросы по структуре. Карточки ведут к соответствующим страницам стенда.</p>
-<nav aria-label="Перейти к схеме"><a href="#ulm">ЮЛ-ком Медиа</a><a href="#sk">Связь Коннект</a><a href="review.csv">Лист замечаний CSV</a></nav>
-
-<section class="board" id="ulm" aria-labelledby="ulm-title">
- <header><h2 id="ulm-title">ЮЛ-ком Медиа</h2><p>11 страниц в основном макете</p></header>
- <div class="root"><article class="node "><a href="https://alexander-cmo.github.io/ulcom-demo/ulcom-dna/light.html">Главная</a><p>Карта и сценарии подключения, услуги, компания, заявка.</p></article></div>
- <div class="branches">
-  <section class="branch"><h3>Верхнее меню</h3><div class="nodes"><article class="node "><a href="https://alexander-cmo.github.io/ulcom-demo/ulcom-dna/pages-light/ulcm-page-operators.html">Операторам</a><p>Магистральные каналы, тёмное волокно, стыки, последняя миля, интернет для операторов.</p></article><article class="node "><a href="https://alexander-cmo.github.io/ulcom-demo/ulcom-dna/pages-light/ulcm-page-business.html">Бизнесу</a><p>Доступ в интернет, VPN, телефония и IPTV. Подключение площадки.</p></article><article class="node "><a href="https://alexander-cmo.github.io/ulcom-demo/ulcom-dna/pages-light/ulcm-page-network.html">Сеть</a><p>Карта сети и точки подключения.</p></article><article class="node "><a href="https://alexander-cmo.github.io/ulcom-demo/ulcom-dna/pages-light/ulcm-page-news.html">Новости</a><p>Публикации компании.</p></article><article class="node "><a href="https://alexander-cmo.github.io/ulcom-demo/ulcom-dna/pages-light/ulcm-page-about.html">О компании</a><p>История и профиль оператора.</p></article><article class="node "><a href="https://alexander-cmo.github.io/ulcom-demo/ulcom-dna/pages-light/ulcm-page-contacts.html">Контакты</a><p>Каналы связи с компанией и запрос предложения.</p></article></div></section>
-  <section class="branch"><h3>Дополнительные страницы</h3><div class="nodes"><article class="node "><a href="https://alexander-cmo.github.io/ulcom-demo/ulcom-dna/pages-light/ulcm-page-capabilities.html">Возможности подключения</a><p>От запроса до подключения.</p></article><article class="node "><a href="https://alexander-cmo.github.io/ulcom-demo/ulcom-dna/pages-light/ulcm-page-mission.html">Миссия</a><p>Принципы работы компании.</p></article><article class="node "><a href="https://alexander-cmo.github.io/ulcom-demo/ulcom-dna/pages-light/ulcm-page-documents.html">Документы</a><p>Лицензии и документы компании.</p></article><article class="node "><a href="https://alexander-cmo.github.io/ulcom-demo/ulcom-dna/pages-light/ulcm-page-careers.html">Вакансии</a><p>Работа в компании.</p></article></div></section>
- </div>
- <h3>Как клиент доходит до заявки</h3>
- <ol class="flow" aria-label="Последовательность действий"><li>Сценарий на карте или раздел для своего бизнеса</li><li>Услуга и параметры подключения</li><li>Запрос ТКП</li></ol>
- <aside><h3>На согласование</h3>
-  <p>Нужны ли пять отдельных страниц из редакции для сравнения? Если да, уточняем, где на них переходить из основного макета.</p>
-  <div class="nodes proposed">
-   <article class="node proposal"><a href="https://alexander-cmo.github.io/ulcom-demo/content-dna/ulm/ulcm-page-support.html">Поддержка</a></article>
-   <article class="node proposal"><a href="https://alexander-cmo.github.io/ulcom-demo/content-dna/ulm/ulcm-service-channels.html">Каналы связи</a></article><article class="node proposal"><a href="https://alexander-cmo.github.io/ulcom-demo/content-dna/ulm/ulcm-service-internet.html">Интернет</a></article><article class="node proposal"><a href="https://alexander-cmo.github.io/ulcom-demo/content-dna/ulm/ulcm-service-transit.html">IP-транзит</a></article><article class="node proposal"><a href="https://alexander-cmo.github.io/ulcom-demo/content-dna/ulm/ulcm-service-vpn.html">VPN</a></article>
+*{box-sizing:border-box}
+body{margin:0;color:#192941;background:#f8fafc;font:15px/1.45 system-ui,sans-serif}
+.layout{height:100vh;height:100dvh;display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+header,footer{background:#fff;padding:12px clamp(12px,3vw,32px);border-block:1px solid #d5dee9}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1{font-size:clamp(17px,2.4vw,25px);margin:0}
+a{color:#185397;text-underline-offset:3px}
+.controls{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+button{color:inherit;background:#fff;border:1px solid #b9c9dc;border-radius:6px;padding:8px 11px;font:inherit;cursor:pointer}
+#page-actions[hidden]{display:none}
+button[aria-pressed=true]{background:#194679;color:white;border-color:#194679}
+:focus-visible{outline:3px solid #296bd0;outline-offset:3px}
+#canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab}
+#canvas.dragging{cursor:grabbing}
+svg text{font-family:system-ui,sans-serif;pointer-events:none}
+.node rect{fill:white;stroke:#9aafc9;stroke-width:1.6}
+.node text{fill:#193754;font-size:19px;font-weight:650}
+.node .caption{fill:#344e6a;font-weight:450;font-size:14px}
+.node.root rect{fill:#dcecff;stroke:#376caa;stroke-width:2}
+.node.service rect{fill:#edfaf6;stroke:#65a896}
+.node:hover rect,.node:focus rect{stroke:#205dc2;stroke-width:3}
+.edge{fill:none;stroke:#627d9d;stroke-width:2;pointer-events:none}
+.legend{display:flex;align-items:center;justify-content:space-between;gap:6px 20px;flex-wrap:wrap;font-size:13px}
+#zoom-value{min-width:3.5em;text-align:center}
+@media(max-width:600px){header,footer{padding:8px 10px}.controls{gap:4px}button{padding:7px}.legend{font-size:12px}}
+@media print{.layout{height:95vh}header .controls,footer{display:none}#canvas{height:100%}}
+</style>
+</head>
+<body>
+<main class="layout">
+<header>
+  <div><a href="index.html">Комплект передачи</a><h1>Структура сайтов для согласования</h1></div>
+  <div class="controls" aria-label="Выбор сайта">
+    <button type="button" data-site="ulm" aria-pressed="true">ЮЛ-ком Медиа</button>
+    <button type="button" data-site="sk" aria-pressed="false">Связь Коннект</button>
   </div>
- </aside>
-</section>
+  <div class="controls" id="page-actions" hidden>
+    <button type="button" id="back">← К структуре сайта</button>
+    <a id="open-page" target="_blank" rel="noopener">Открыть макет ↗</a>
+  </div>
+  <div class="controls" aria-label="Масштаб холста">
+    <button type="button" id="minus" aria-label="Уменьшить">−</button>
+    <output id="zoom-value" aria-label="Масштаб"></output>
+    <button type="button" id="plus" aria-label="Увеличить">+</button>
+    <button type="button" id="fit">Вся схема</button>
+  </div>
+</header>
+<svg id="canvas" tabindex="0" aria-label="Интерактивная блок-схема"
+     aria-describedby="canvas-help" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.15" fill="#c6d4e5"/>
+    </pattern>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#627d9d"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#dots)"/>
+  <g id="scene"></g>
+</svg>
+<footer class="legend">
+  <span id="canvas-help">Перетаскивайте холст. Колесо и +/− меняют масштаб. Стрелки на клавиатуре перемещают холст. Выберите страницу, чтобы увидеть блоки внутри неё.</span>
+  <a id="notes" href="review.csv">Лист замечаний CSV</a>
+</footer>
+</main>
+<script>
+const svgNS = 'http://www.w3.org/2000/svg';
+const canvas = document.querySelector('#canvas');
+const scene = document.querySelector('#scene');
+const base = 'https://alexander-cmo.github.io/ulcom-demo/';
+const ulmPage = slug => 'ulcom-dna/pages-light/ulcm-page-' + slug + '.html';
+const skPage = slug => 'svyaz-concepts/37-pages/' + slug + '.html';
 
-<section class="board" id="sk" aria-labelledby="sk-title">
- <header><h2 id="sk-title">Связь Коннект</h2><p>15 страниц в основном макете</p></header>
- <div class="root"><article class="node "><a href="https://alexander-cmo.github.io/ulcom-demo/svyaz-concepts/37-dna.html">Главная</a><p>Разрез кабеля, выбор направления работ, расчётный пример маршрута, заявка.</p></article></div>
- <div class="branches">
-  <section class="branch"><h3>Верхнее меню</h3><div class="nodes"><article class="node "><a href="https://alexander-cmo.github.io/ulcom-demo/svyaz-concepts/37-pages/uslugi.html">Услуги</a><p>Каталог восьми направлений работ.</p></article><article class="node "><a href="https://alexander-cmo.github.io/ulcom-demo/svyaz-concepts/37-pages/proekty.html">Проекты</a><p>Типовые задачи и опыт совместного строительства.</p></article><article class="node "><a href="https://alexander-cmo.github.io/ulcom-demo/svyaz-concepts/37-pages/geografiya.html">География</a><p>География работ в текущем меню макета.</p></article><article class="node "><a href="https://alexander-cmo.github.io/ulcom-demo/svyaz-concepts/37-pages/o-kompanii.html">О компании</a><p>Профиль подрядчика и история.</p></article><article class="node "><a href="https://alexander-cmo.github.io/ulcom-demo/svyaz-concepts/37-pages/dokumenty.html">Документы</a><p>Документы компании.</p></article><article class="node "><a href="https://alexander-cmo.github.io/ulcom-demo/svyaz-concepts/37-pages/kontakty.html">Контакты</a><p>Запрос по объекту и контакты.</p></article></div></section>
-  <section class="branch"><h3>Каталог → страницы услуг</h3><div class="nodes"><article class="node "><a href="https://alexander-cmo.github.io/ulcom-demo/svyaz-concepts/37-pages/proektirovanie.html">Проектирование и изыскания</a></article><article class="node "><a href="https://alexander-cmo.github.io/ulcom-demo/svyaz-concepts/37-pages/stroitelstvo.html">Строительство линий</a></article><article class="node "><a href="https://alexander-cmo.github.io/ulcom-demo/svyaz-concepts/37-pages/zemlyanye-raboty.html">Канализация и земляные работы</a></article><article class="node "><a href="https://alexander-cmo.github.io/ulcom-demo/svyaz-concepts/37-pages/perehody.html">Скрытые и бестраншейные переходы</a></article><article class="node "><a href="https://alexander-cmo.github.io/ulcom-demo/svyaz-concepts/37-pages/montazh.html">Монтаж, наладка и измерения</a></article><article class="node "><a href="https://alexander-cmo.github.io/ulcom-demo/svyaz-concepts/37-pages/ognezashchita.html">Огнезащита кабелей</a></article><article class="node "><a href="https://alexander-cmo.github.io/ulcom-demo/svyaz-concepts/37-pages/obsluzhivanie.html">Обслуживание и восстановление</a></article><article class="node "><a href="https://alexander-cmo.github.io/ulcom-demo/svyaz-concepts/37-pages/sovmestnoe-stroitelstvo.html">Совместное строительство</a></article></div></section>
- </div>
- <h3>Как клиент доходит до запроса сметы</h3>
- <ol class="flow" aria-label="Последовательность действий"><li>Выбор направления через разрез кабеля или каталог</li><li>Состав работ и данные об объекте</li><li>Запрос предложения</li></ol>
- <aside><h3>На согласование</h3>
-  <p>Карта маршрута находится на главной. В основном макете также есть пункт «География» в меню. Если оставляем страницу, её задача перед показом заказчику должна быть ясной: рассказать, где компания выполняет работы. Расчёт маршрута остаётся на главной.</p>
- </aside>
-</section>
+const sites = {
+  ulm: {
+    title: 'ЮЛ-ком Медиа',
+    home: 'ulcom-dna/light.html',
+    description: 'Карта сети и сценарии подключения',
+    count: '11 страниц',
+    menu: [
+      ['Операторам', ulmPage('operators')],
+      ['Бизнесу', ulmPage('business')],
+      ['Сеть', ulmPage('network')],
+      ['Новости', ulmPage('news')],
+      ['О компании', ulmPage('about')],
+      ['Контакты', ulmPage('contacts')]
+    ],
+    groups: [
+      {title: 'Страницы о компании', items: [
+        ['Миссия', ulmPage('mission')],
+        ['Документы', ulmPage('documents')],
+        ['Вакансии', ulmPage('careers')]
+      ]},
+      {title: 'Отдельная страница', source: 'home', items: [
+        ['Возможности|подключения', ulmPage('capabilities')]
+      ]}
+    ],
+    note: ['Вопрос по структуре', 'Добавляем ли поддержку и четыре отдельные страницы услуг?', 'Эти пять страниц доступны в редакции для сравнения.']
+  },
+  sk: {
+    title: 'Связь Коннект',
+    home: 'svyaz-concepts/37-dna.html',
+    description: 'Разрез кабеля, расчёт маршрута, заявка',
+    count: '15 страниц',
+    menu: [
+      ['Услуги', skPage('uslugi')],
+      ['Проекты', skPage('proekty')],
+      ['География', skPage('geografiya')],
+      ['О компании', skPage('o-kompanii')],
+      ['Документы', skPage('dokumenty')],
+      ['Контакты', skPage('kontakty')]
+    ],
+    services: [
+      ['Проектирование|и изыскания', skPage('proektirovanie')],
+      ['Строительство|линий', skPage('stroitelstvo')],
+      ['Канализация|и земляные работы', skPage('zemlyanye-raboty')],
+      ['Скрытые переходы', skPage('perehody')],
+      ['Монтаж|и измерения', skPage('montazh')],
+      ['Огнезащита|кабелей', skPage('ognezashchita')],
+      ['Обслуживание|и восстановление', skPage('obsluzhivanie')],
+      ['Совместное|строительство', skPage('sovmestnoe-stroitelstvo')]
+    ],
+    note: ['Вопрос по структуре', 'Оставляем ли отдельную страницу «География» в меню?', 'Расчёт маршрута расположен на главной.']
+  }
+};
 
-</main></body></html>
+const pageBlocks = {
+  "ulcom-dna/light.html": {
+    "title": "Магистральная связь Москвы и области",
+    "blocks": [
+      "Шапка и навигация",
+      "Первый экран · карта сети и сценарии подключения",
+      "Оператор связи с собственной волоконно-оптической сетью в Москве и области",
+      "Компания и сеть в цифрах",
+      "Почему ЮЛ-ком Медиа",
+      "Москва, область и Тверская",
+      "Четыре вида услуг связи",
+      "Сеть строит и обслуживает своя группа",
+      "Начнём с вашего адреса",
+      "Подвал сайта"
+    ]
+  },
+  "ulcom-dna/pages-light/ulcm-page-about.html": {
+    "title": "Строим и держим собственную магистраль",
+    "blocks": [
+      "Шапка и навигация",
+      "Первый экран · Строим и держим собственную магистраль",
+      "Две даты и одна сеть",
+      "Магистральный провайдер",
+      "Четыре вида услуг связи",
+      "Подробнее о компании",
+      "Начнём с вашего адреса",
+      "Подвал сайта"
+    ]
+  },
+  "ulcom-dna/pages-light/ulcm-page-business.html": {
+    "title": "Связь для офиса на своей магистрали",
+    "blocks": [
+      "Шапка и навигация",
+      "Первый экран · Связь для офиса на своей магистрали",
+      "Что подключаем компаниям",
+      "Заводим оптику в здание",
+      "Одна компания на всей трассе",
+      "Подключим ваш офис",
+      "Подвал сайта"
+    ]
+  },
+  "ulcom-dna/pages-light/ulcm-page-capabilities.html": {
+    "title": "Возможности группы",
+    "blocks": [
+      "Шапка и навигация",
+      "Первый экран · Возможности группы",
+      "Три компании, одна сеть",
+      "Обсудим вашу задачу",
+      "Подвал сайта"
+    ]
+  },
+  "ulcom-dna/pages-light/ulcm-page-careers.html": {
+    "title": "Работа в компании",
+    "blocks": [
+      "Шапка и навигация",
+      "Первый экран · Работа в компании",
+      "Как откликнуться",
+      "Отправить резюме",
+      "Подвал сайта"
+    ]
+  },
+  "ulcom-dna/pages-light/ulcm-page-contacts.html": {
+    "title": "Свяжитесь с нами",
+    "blocks": [
+      "Шапка и навигация",
+      "Первый экран · Свяжитесь с нами",
+      "Офис и центральный узел сети",
+      "Подготовим предложение",
+      "Напишите или позвоните",
+      "Подвал сайта"
+    ]
+  },
+  "ulcom-dna/pages-light/ulcm-page-documents.html": {
+    "title": "Документы",
+    "blocks": [
+      "Шапка и навигация",
+      "Первый экран · Документы",
+      "Четыре вида услуг связи",
+      "Документы для договора",
+      "Подвал сайта"
+    ]
+  },
+  "ulcom-dna/pages-light/ulcm-page-mission.html": {
+    "title": "Нам по пути",
+    "blocks": [
+      "Шапка и навигация",
+      "Первый экран · Нам по пути",
+      "Позиционирование компании",
+      "Ролик о группе компаний",
+      "Обсудим вашу задачу",
+      "Подвал сайта"
+    ]
+  },
+  "ulcom-dna/pages-light/ulcm-page-network.html": {
+    "title": "Схема сети",
+    "blocks": [
+      "Шапка и навигация",
+      "Первый экран · карта сети и выбор точек",
+      "Где мы присутствуем",
+      "Как росла магистраль",
+      "Канал между вашими точками",
+      "Подвал сайта"
+    ]
+  },
+  "ulcom-dna/pages-light/ulcm-page-news.html": {
+    "title": "Новости компании",
+    "blocks": [
+      "Шапка и навигация",
+      "Первый экран · Новости компании",
+      "Из ленты прежнего сайта",
+      "Ролик о группе компаний",
+      "Вопрос для пресс-службы",
+      "Подвал сайта"
+    ]
+  },
+  "ulcom-dna/pages-light/ulcm-page-operators.html": {
+    "title": "Магистраль для операторов и провайдеров",
+    "blocks": [
+      "Шапка и навигация",
+      "Первый экран · предложение для операторов",
+      "Транспорт, волокно и стыки",
+      "Своя магистраль, а не перепродажа",
+      "Техническое коммерческое предложение",
+      "Подвал сайта"
+    ]
+  },
+  "svyaz-concepts/37-dna.html": {
+    "title": "Линия связи в одних руках",
+    "blocks": [
+      "Шапка и навигация",
+      "Первый экран · разрез кабеля и выбор направления",
+      "Подрядчик полного цикла по волоконно-оптическим линиям связи",
+      "Линия между двумя точками",
+      "Направления работ и география выездов",
+      "Из чего складывается готовая линия",
+      "Почему выбирают компанию",
+      "Затухание и задержка по длине трассы",
+      "Измерения и документы по фактической трассе",
+      "Сверим время на объекте",
+      "Соберём проект под вашу задачу",
+      "Подвал сайта"
+    ]
+  },
+  "svyaz-concepts/37-pages/dokumenty.html": {
+    "title": "Документы",
+    "blocks": [
+      "Шапка и навигация",
+      "Первый экран · Документы",
+      "Сканы лицензий",
+      "Комплект для закупки",
+      "Подвал сайта"
+    ]
+  },
+  "svyaz-concepts/37-pages/geografiya.html": {
+    "title": "География работ",
+    "blocks": [
+      "Шапка и навигация",
+      "Первый экран · карта и список точек",
+      "Что нужно для расчёта трассы",
+      "Обсудим вашу задачу",
+      "Подвал сайта"
+    ]
+  },
+  "svyaz-concepts/37-pages/kontakty.html": {
+    "title": "Контакты",
+    "blocks": [
+      "Шапка и навигация",
+      "Первый экран · Контакты",
+      "Опишите задачу",
+      "Порядок взаимодействия",
+      "Подвал сайта"
+    ]
+  },
+  "svyaz-concepts/37-pages/montazh.html": {
+    "title": "Монтаж, наладка и измерения",
+    "blocks": [
+      "Шапка и навигация",
+      "Первый экран · Монтаж, наладка и измерения",
+      "Что входит в работы",
+      "Монтаж на объекте",
+      "Затухание и задержка по длине трассы",
+      "Как проходит работа",
+      "Обсудим вашу задачу",
+      "Подвал сайта"
+    ]
+  },
+  "svyaz-concepts/37-pages/o-kompanii.html": {
+    "title": "О компании",
+    "blocks": [
+      "Шапка и навигация",
+      "Первый экран · О компании",
+      "Строительство и обслуживание линий",
+      "Для кого мы работали",
+      "Одна группа, две компании",
+      "Обсудим вашу задачу",
+      "Подвал сайта"
+    ]
+  },
+  "svyaz-concepts/37-pages/obsluzhivanie.html": {
+    "title": "Обслуживание и восстановление",
+    "blocks": [
+      "Шапка и навигация",
+      "Первый экран · Обслуживание и восстановление",
+      "Что входит в работы",
+      "Обслуживание на объекте",
+      "Как проходит работа",
+      "Обсудим вашу задачу",
+      "Подвал сайта"
+    ]
+  },
+  "svyaz-concepts/37-pages/ognezashchita.html": {
+    "title": "Огнезащита кабелей",
+    "blocks": [
+      "Шапка и навигация",
+      "Первый экран · Огнезащита кабелей",
+      "Что входит в работы",
+      "Как проходит работа",
+      "Обсудим вашу задачу",
+      "Подвал сайта"
+    ]
+  },
+  "svyaz-concepts/37-pages/perehody.html": {
+    "title": "Скрытые и бестраншейные переходы",
+    "blocks": [
+      "Шапка и навигация",
+      "Первый экран · Скрытые и бестраншейные переходы",
+      "Что входит в работы",
+      "Как проходит работа",
+      "Обсудим вашу задачу",
+      "Подвал сайта"
+    ]
+  },
+  "svyaz-concepts/37-pages/proektirovanie.html": {
+    "title": "Проектирование и изыскания",
+    "blocks": [
+      "Шапка и навигация",
+      "Первый экран · Проектирование и изыскания",
+      "Что входит в работы",
+      "Проектирование на объекте",
+      "Как проходит работа",
+      "Обсудим вашу задачу",
+      "Подвал сайта"
+    ]
+  },
+  "svyaz-concepts/37-pages/proekty.html": {
+    "title": "Проекты и задачи",
+    "blocks": [
+      "Шапка и навигация",
+      "Первый экран · примеры типовых задач",
+      "Типовые задачи и фильтр проектов",
+      "Строим вместе с партнёрами",
+      "Обсудим вашу задачу",
+      "Подвал сайта"
+    ]
+  },
+  "svyaz-concepts/37-pages/sovmestnoe-stroitelstvo.html": {
+    "title": "Совместное строительство",
+    "blocks": [
+      "Шапка и навигация",
+      "Первый экран · Совместное строительство",
+      "Что входит в работы",
+      "Как проходит работа",
+      "Обсудим вашу задачу",
+      "Подвал сайта"
+    ]
+  },
+  "svyaz-concepts/37-pages/stroitelstvo.html": {
+    "title": "Строительство ВОЛС и медных линий",
+    "blocks": [
+      "Шапка и навигация",
+      "Первый экран · Строительство ВОЛС и медных линий",
+      "Что входит в работы",
+      "Строительство на объекте",
+      "Как проходит работа",
+      "Обсудим вашу задачу",
+      "Подвал сайта"
+    ]
+  },
+  "svyaz-concepts/37-pages/uslugi.html": {
+    "title": "Услуги",
+    "blocks": [
+      "Шапка и навигация",
+      "Первый экран · Услуги",
+      "Состав работ по направлениям",
+      "Из чего складывается готовая линия",
+      "Обсудим вашу задачу",
+      "Подвал сайта"
+    ]
+  },
+  "svyaz-concepts/37-pages/zemlyanye-raboty.html": {
+    "title": "Канализация и земляные работы",
+    "blocks": [
+      "Шапка и навигация",
+      "Первый экран · Канализация и земляные работы",
+      "Что входит в работы",
+      "Земляные работы на объекте",
+      "Как проходит работа",
+      "Обсудим вашу задачу",
+      "Подвал сайта"
+    ]
+  }
+};
+let selected = 'ulm';
+let activePage = null;
+let bounds = { width: 1500, height: 580 };
+let view = { x: 0, y: 0, scale: 1 };
+
+function element(tag, attributes = {}, parent = scene) {
+  const item = document.createElementNS(svgNS, tag);
+  for (const [name, value] of Object.entries(attributes)) item.setAttribute(name, value);
+  parent.append(item);
+  return item;
+}
+
+function text(parent, label, x, y, attributes = {}) {
+  const item = element('text', { x, y, ...attributes }, parent);
+  item.textContent = label;
+  return item;
+}
+
+function node(item, x, y, width, height, kind = '') {
+  const [label, href, caption] = item;
+  const anchor = element('a', { href: base + href, class: 'node ' + kind,
+    'aria-label': label.replaceAll('|', ' ') + ' · открыть схему блоков' });
+  anchor.addEventListener('click', event => {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.defaultPrevented) return;
+    event.preventDefault();
+    navigate(selected, href);
+  });
+  element('rect', { x, y, width, height, rx: 9 }, anchor);
+  const lines = label.split('|');
+  const top = y + height / 2 + 6 - (lines.length - 1) * 12 - (caption ? 10 : 0);
+  lines.forEach((line, index) => text(anchor, line, x + width / 2, top + index * 24, {'text-anchor': 'middle'}));
+  if (caption) text(anchor, caption, x + width / 2, top + 23, {class: 'caption', 'text-anchor': 'middle'});
+}
+
+function edge(path, arrow = false) {
+  element('path', {d:path, class:'edge', ...(arrow ? {'marker-end':'url(#arrow)'} : {})});
+}
+
+function fan(fromX, fromY, atY, destinations) {
+  const xs = destinations.map(([x]) => x);
+  edge('M ' + fromX + ' ' + fromY + ' V ' + atY);
+  edge('M ' + Math.min(fromX, ...xs) + ' ' + atY + ' H ' + Math.max(fromX, ...xs));
+  for (const [x, y] of destinations) edge('M ' + x + ' ' + atY + ' V ' + (y - 3), true);
+}
+
+function heading(label, x, y) {
+  text(scene, label, x, y, {fill:'#375678','font-size':15,'font-weight':650});
+}
+
+function render() {
+  scene.replaceChildren();
+  if (activePage) { renderPage(); return; }
+  const data = sites[selected];
+  bounds = {width: 1500, height: selected === 'ulm' ? 610 : 670};
+  text(scene, data.title, 38, 49, {fill:'#192941','font-size':32,'font-weight':750});
+  heading(data.count, 40, 76);
+
+  const menu = data.menu.map((item, index) => ({item, x:48 + index * 236, y:242, width:218, height:72}));
+  fan(750, 173, 205, menu.map(n => [n.x + n.width / 2, n.y]));
+  heading('Верхнее меню', 48, 225);
+
+  if (data.services) {
+    const services = data.services.map((item, index) => ({
+      item, x:48 + index * 178, y:418, width:164, height:82
+    }));
+    fan(157, 314, 377, services.map(n => [n.x + n.width / 2, n.y]));
+    heading('Страницы услуг', 48, 402);
+    for (const n of services) node(n.item,n.x,n.y,n.width,n.height,'service');
+  } else {
+    edge('M 580 128 H 27 V 382 H 148 V 410', true);
+    for (const group of data.groups) {
+      const company = group.source !== 'home';
+      const firstX = company ? 792 : 48;
+      const children = group.items.map((item, index) => ({
+        item, x:firstX + index * 211, y:413, width:200, height:74
+      }));
+      if (company) fan(1101,314,366,children.map(n => [n.x+n.width/2,n.y]));
+      heading(group.title,firstX,398);
+      for (const n of children) node(n.item,n.x,n.y,n.width,n.height,'service');
+    }
+  }
+
+  node(['Главная',data.home,data.description],580,87,340,86,'root');
+  for (const n of menu) node(n.item,n.x,n.y,n.width,n.height);
+
+  const noteY = selected === 'ulm' ? 510 : 545;
+  element('rect',{x:48,y:noteY,width:690,height:86,rx:6,fill:'#fff2bf',stroke:'#c3a14e'});
+  data.note.forEach((line,index) => text(scene,line,64,noteY + 22 + index * 23,
+    {fill:'#553f13','font-size':15,'font-weight':index ? 450 : 700}));
+}
+
+function renderPage() {
+  const page = pageBlocks[activePage];
+  const width = 720;
+  const start = 106;
+  const interval = 73;
+  bounds = {width, height: start + page.blocks.length * interval + 10};
+  text(scene, page.title, width / 2, 43, {
+    fill:'#192941','font-size':21,'font-weight':750,'text-anchor':'middle'
+  });
+  text(scene, 'Блоки страницы в порядке просмотра', width / 2, 70, {
+    fill:'#375678','font-size':15,'text-anchor':'middle'
+  });
+  page.blocks.forEach((label, index) => {
+    const y = start + index * interval;
+    if (index > 0) edge('M 360 ' + (y - interval + 54) + ' V ' + (y - 4), true);
+    const group = element('g', {class:'node' + (index === 1 ? ' root' : '')});
+    element('rect', {x:30,y,width:660,height:54,rx:9}, group);
+    text(group, label, width / 2, y + 33, {'text-anchor':'middle'});
+  });
+}
+
+function paint() {
+  scene.setAttribute('transform', 'translate(' + view.x + ' ' + view.y + ') scale(' + view.scale + ')');
+  document.querySelector('#zoom-value').textContent = Math.round(view.scale * 100) + '%';
+}
+
+function fit() {
+  const width = canvas.clientWidth;
+  const height = canvas.clientHeight;
+  const scale = Math.min((width - 20) / bounds.width, (height - 20) / bounds.height, 1.15);
+  view = {scale, x:(width - bounds.width * scale) / 2, y:(height - bounds.height * scale) / 2};
+  paint();
+}
+
+function zoom(multiplier, x = canvas.clientWidth / 2, y = canvas.clientHeight / 2) {
+  const scale = Math.min(3, Math.max(0.16, view.scale * multiplier));
+  const ratio = scale / view.scale;
+  view = {scale,x:x-(x-view.x)*ratio,y:y-(y-view.y)*ratio};
+  paint();
+}
+
+function choose(site, page = null) {
+  selected = site;
+  activePage = page && pageBlocks[page] ? page : null;
+  for (const button of document.querySelectorAll('[data-site]')) {
+    button.setAttribute('aria-pressed', String(button.dataset.site === site));
+  }
+  const actions = document.querySelector('#page-actions');
+  actions.hidden = !activePage;
+  if (activePage) document.querySelector('#open-page').href = base + activePage;
+  canvas.setAttribute('aria-label', activePage
+    ? 'Блоки страницы ' + pageBlocks[activePage].title
+    : 'Блок-схема сайта ' + sites[site].title);
+  render();
+  fit();
+}
+
+function navigate(site, page = null) {
+  const hash = site + (page ? '|' + encodeURIComponent(page) : '');
+  if (location.hash.slice(1) !== hash) history.pushState(null, '', '#' + hash);
+  choose(site, page);
+  canvas.focus({preventScroll:true});
+}
+
+function readLocation() {
+  const [site, page] = location.hash.slice(1).split('|');
+  let decoded = null;
+  try { if (page) decoded = decodeURIComponent(page); } catch {}
+  const key = site === 'sk' ? 'sk' : 'ulm';
+  const prefix = key === 'sk' ? 'svyaz-concepts/' : 'ulcom-dna/';
+  choose(key, decoded?.startsWith(prefix) ? decoded : null);
+}
+window.addEventListener('popstate', readLocation);
+window.addEventListener('hashchange', readLocation);
+document.querySelectorAll('[data-site]').forEach(button => button.addEventListener('click', () => navigate(button.dataset.site)));
+document.querySelector('#back').addEventListener('click', () => navigate(selected));
+document.querySelector('#plus').addEventListener('click', () => zoom(1.25));
+document.querySelector('#minus').addEventListener('click', () => zoom(0.8));
+document.querySelector('#fit').addEventListener('click', fit);
+canvas.addEventListener('wheel', event => {
+  event.preventDefault();
+  const rect = canvas.getBoundingClientRect();
+  zoom(event.deltaY > 0 ? 0.88 : 1.14, event.clientX - rect.left, event.clientY - rect.top);
+}, {passive:false});
+
+let gesture;
+let suppressClick = false;
+canvas.addEventListener('pointerdown', event => {
+  if (event.button !== 0 || gesture) return;
+  suppressClick = false;
+  gesture = {id:event.pointerId,x:event.clientX,y:event.clientY,startX:view.x,startY:view.y,moved:false};
+});
+canvas.addEventListener('pointermove', event => {
+  if (!gesture || event.pointerId !== gesture.id) return;
+  const dx = event.clientX - gesture.x;
+  const dy = event.clientY - gesture.y;
+  if (!gesture.moved && Math.hypot(dx,dy) < 6) return;
+  if (!gesture.moved) canvas.setPointerCapture(event.pointerId);
+  gesture.moved = true;
+  canvas.classList.add('dragging');
+  view.x = gesture.startX + dx;
+  view.y = gesture.startY + dy;
+  paint();
+});
+function endGesture(event) {
+  if (!gesture || event.pointerId !== gesture.id) return;
+  suppressClick = gesture.moved;
+  gesture = null;
+  canvas.classList.remove('dragging');
+}
+canvas.addEventListener('pointerup', endGesture);
+canvas.addEventListener('pointercancel', endGesture);
+canvas.addEventListener('pointerleave', event => {
+  if (!gesture?.moved) endGesture(event);
+});
+canvas.addEventListener('click', event => {
+  if (suppressClick && event.detail) event.preventDefault();
+}, true);
+canvas.addEventListener('keydown', event => {
+  const directions = {ArrowLeft:[50,0],ArrowRight:[-50,0],ArrowUp:[0,50],ArrowDown:[0,-50]};
+  const direction = directions[event.key];
+  if (!direction) return;
+  event.preventDefault();
+  view.x += direction[0];
+  view.y += direction[1];
+  paint();
+});
+window.addEventListener('resize', fit);
+readLocation();
+</script>
+</body>
+</html>
