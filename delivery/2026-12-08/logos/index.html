@@ -51,51 +51,92 @@ dialog p{margin:8px 0}
 dialog select{font:inherit;font-size:16px;color:inherit;max-width:100%;padding:8px;border:1px solid var(--line);background:white}
 :focus-visible{outline:3px solid #1898de;outline-offset:3px}
 @media(max-width:800px){nav{gap:12px}section{padding:28px 0 40px}.row,aside{grid-template-columns:1fr}.row{gap:22px}.art{aspect-ratio:2.25}.topline{gap:14px;margin-bottom:18px}h3{font-size:18px}.tools{gap:6px;flex-wrap:wrap}button{padding:10px;font-size:14px}.tools b{display:none}nav a:first-child{flex-basis:100%}dialog{padding:10px}dialog .art{aspect-ratio:1.75}dialog .art img{width:96%}dialog.sk .art{aspect-ratio:2.25}.files{gap:5px}dialog .tools{display:grid;grid-template-columns:1fr 1fr;gap:4px 8px;align-items:center}dialog .tools select{grid-row:1;grid-column:1/-1;width:100%}dialog #compare{grid-column:1/-1}dialog .tools a{text-align:center;font-size:14px}dialog .tools button{padding:10px 0}dialog h3{font-size:16px}dialog .files{flex-wrap:nowrap}dialog #leave{white-space:nowrap}article p{font-size:15px}}
+
+#motion{padding:36px 0 42px;border-bottom:1px solid var(--line)}
+#motion .topline{align-items:center;margin-bottom:20px}
+#motion h1{font-size:clamp(28px,3.2vw,48px)}
+#motion video{width:100%;aspect-ratio:16/9;display:block;cursor:pointer}
+#motion figure{min-width:0}
+#motion figure:last-child video{outline:1px solid #dfe7ef;outline-offset:-1px}
+#motion .files{gap:16px;justify-content:start}
+#motion .files h3,article h3{margin-right:auto}
+#motion a{white-space:nowrap}
+#repeat,.play{color:var(--blue);font-weight:500;display:inline-flex;align-items:center;gap:7px;padding:8px 0}
+#repeat{border-bottom:1px solid;padding:2px 0}
+.play:before{content:'';border-block:5px solid transparent;border-left:8px solid;display:inline-block}
+.play.on:before{border-block:0;border-inline:3px solid;width:3px;height:10px}
+.fresh{grid-template-columns:repeat(3,minmax(0,1fr));margin:0 0 36px;padding:0 0 32px;border-bottom:1px solid var(--line)}
+.fresh .art img{width:79%}
+#sk .fresh .art{aspect-ratio:2.7}
+#sk .fresh .art img{width:96%;margin-left:4%}
+#sk.small .fresh .art img{width:min(265px,80%)}.small .fresh .art img{width:min(152px,64%)}
+.fresh .files{margin-top:8px}
+.jump{display:flex;gap:12px 24px;flex-wrap:wrap;font-size:15px;margin-top:24px}
+article,.fresh{scroll-margin:16px}
+#note{font-size:16px;color:#36516b}
+#note:empty{display:none}
+@media(min-width:801px) and (max-width:1060px){.fresh{gap:20px 14px}#motion .files{gap:12px;font-size:14px}#motion .files h3{font-size:18px}}
+@media(max-width:800px){#motion{padding:24px 0}.fresh{grid-template-columns:1fr;margin:0 0 22px;padding-bottom:22px}.fresh .art img{width:74%}#motion .files{gap:7px 12px}#motion .files a,.play{font-size:14px}#motion .files h3{font-size:17px}nav, .jump{font-size:14px;gap:9px 16px}.jump{margin-top:14px}#motion .topline{margin-bottom:14px}.files a{font-size:14px}#sk .fresh .art{aspect-ratio:3.26}}
+@media(max-width:360px){#motion .files{gap:6px}#motion .files a,.play{font-size:13px}}
 </style></head>
-<body><nav><a href="../">Комплект сдачи</a><a href="#ulm">ЮЛМ</a><a href="#sk">Связь Коннект</a><a href="selection.zip" download>Скачать SVG</a></nav>
-<section id="ulm"><div class="topline"><h1>ЮЛ-ком Медиа</h1><p>Восемь начертаний в орбите 3Б.1. Во всех версиях дуги и красный сегмент остаются на месте.</p></div><div class="tools" hidden><div><button class="bg" aria-pressed="true">Светлый фон</button><button class="bg" aria-pressed="false">Тёмный фон</button></div><b>Нажмите на знак для сравнения</b><button class="size" aria-pressed="false">Малый размер</button></div><div class="row"><article id="ulm-4" data-key="ulm-4"><a class="art" href="ulm-4.svg" aria-label="Сравнить ЮЛМ 4 · Круг"><img src="ulm-4.svg" alt="ЮЛМ 4 · Круг"></a>
-<div class="files"><h3>ЮЛМ 4 · Круг</h3><a href="ulm-4.svg" download>SVG</a></div><p>Круглая «Ю», мягкая вершина «Л» и неглубокая выемка в «М».</p></article>
-<article id="ulm-5" data-key="ulm-5"><a class="art" href="ulm-5.svg" aria-label="Сравнить ЮЛМ 5 · Радиус"><img src="ulm-5.svg" alt="ЮЛМ 5 · Радиус"></a>
-<div class="files"><h3>ЮЛМ 5 · Радиус</h3><a href="ulm-5.svg" download>SVG</a></div><p>Скруглённые углы «Ю» повторяются в сгибах «Л» и «М».</p></article>
-<article id="ulm-6" data-key="ulm-6"><a class="art" href="ulm-6.svg" aria-label="Сравнить ЮЛМ 6 · Кириллица"><img src="ulm-6.svg" alt="ЮЛМ 6 · Кириллица"></a>
-<div class="files"><h3>ЮЛМ 6 · Кириллица</h3><a href="ulm-6.svg" download>SVG</a></div><p>У «Л» прямая верхняя перекладина и загнутый левый штрих.</p></article>
-<article id="ulm-7" data-key="ulm-7"><a class="art" href="ulm-7.svg" aria-label="Сравнить ЮЛМ 7 · Наклон"><img src="ulm-7.svg" alt="ЮЛМ 7 · Наклон"></a>
-<div class="files"><h3>ЮЛМ 7 · Наклон</h3><a href="ulm-7.svg" download>SVG</a></div><p>Стойки наклонены вправо по ходу верхней дуги.</p></article>
-<article id="ulm-8" data-key="ulm-8"><a class="art" href="ulm-8.svg" aria-label="Сравнить ЮЛМ 8 · Контраст"><img src="ulm-8.svg" alt="ЮЛМ 8 · Контраст"></a>
-<div class="files"><h3>ЮЛМ 8 · Контраст</h3><a href="ulm-8.svg" download>SVG</a></div><p>Тонкие поперечные штрихи и овальный просвет в «Ю».</p></article>
-<article id="ulm-9" data-key="ulm-9"><a class="art" href="ulm-9.svg" aria-label="Сравнить ЮЛМ 9 · Срезы"><img src="ulm-9.svg" alt="ЮЛМ 9 · Срезы"></a>
-<div class="files"><h3>ЮЛМ 9 · Срезы</h3><a href="ulm-9.svg" download>SVG</a></div><p>Грани «Ю» и диагонали «М» встречаются под одним углом.</p></article>
-<article id="ulm-10" data-key="ulm-10"><a class="art" href="ulm-10.svg" aria-label="Сравнить ЮЛМ 10 · Связка"><img src="ulm-10.svg" alt="ЮЛМ 10 · Связка"></a>
-<div class="files"><h3>ЮЛМ 10 · Связка</h3><a href="ulm-10.svg" download>SVG</a></div><p>Правая ножка «Л» плавно переходит в основание «М».</p></article>
-<article id="ulm-11" data-key="ulm-11"><a class="art" href="ulm-11.svg" aria-label="Сравнить ЮЛМ 11 · Изгиб"><img src="ulm-11.svg" alt="ЮЛМ 11 · Изгиб"></a>
-<div class="files"><h3>ЮЛМ 11 · Изгиб</h3><a href="ulm-11.svg" download>SVG</a></div><p>Чуть вогнутые стойки «Ю» и «М» расширяются к концам.</p></article>
-</div><details><summary>Исходный знак 3Б.1 и три предыдущих начертания</summary><div class="row"><article id="ulm-3b1" data-key="ulm-3b1"><a class="art" href="ulm-3b1.svg" aria-label="Сравнить ЮЛМ 3Б.1 · Исходный знак"><img src="ulm-3b1.svg" alt="ЮЛМ 3Б.1 · Исходный знак"></a>
-<div class="files"><h3>ЮЛМ 3Б.1 · Исходный знак</h3><a href="ulm-3b1.svg" download>SVG</a></div><p></p></article>
-<article id="ulm-1" data-key="ulm-1"><a class="art" href="ulm-1.svg" aria-label="Сравнить ЮЛМ 1 · Плотное"><img src="ulm-1.svg" alt="ЮЛМ 1 · Плотное"></a>
-<div class="files"><h3>ЮЛМ 1 · Плотное</h3><a href="ulm-1.svg" download>SVG</a></div><p></p></article>
-<article id="ulm-2" data-key="ulm-2"><a class="art" href="ulm-2.svg" aria-label="Сравнить ЮЛМ 2 · Среднее"><img src="ulm-2.svg" alt="ЮЛМ 2 · Среднее"></a>
-<div class="files"><h3>ЮЛМ 2 · Среднее</h3><a href="ulm-2.svg" download>SVG</a></div><p></p></article>
-<article id="ulm-3" data-key="ulm-3"><a class="art" href="ulm-3.svg" aria-label="Сравнить ЮЛМ 3 · Тонкое"><img src="ulm-3.svg" alt="ЮЛМ 3 · Тонкое"></a>
-<div class="files"><h3>ЮЛМ 3 · Тонкое</h3><a href="ulm-3.svg" download>SVG</a></div><p></p></article>
+<body><nav><a href="../">Комплект сдачи</a><a href="#motion">Анимация</a><a href="#ulm">ЮЛМ</a><a href="#sk">Связь Коннект</a><a href="selection.zip" download>Скачать SVG</a></nav>
+<div id="motion"><div class="topline"><h1>ЮЛМ в движении</h1><button id="repeat" hidden>Повторить обе</button></div><div class="row"><figure><video id="film-10" aria-label="Анимация ЮЛМ 10" poster="ulm-10-poster.png" muted playsinline preload="metadata" controls src="ulm-10-motion.mp4"></video>
+<div class="files"><h3>ЮЛМ 10</h3><button hidden class="play" aria-controls="film-10">Смотреть</button><a href="ulm-10-motion.mp4" download aria-label="Скачать ЮЛМ 10 в MP4">MP4</a><a href="ulm-10-motion.svg" download aria-label="Скачать анимацию ЮЛМ 10 в SVG">SVG</a></div></figure><figure><video id="film-8" aria-label="Анимация ЮЛМ 8" poster="ulm-8-poster.png" muted playsinline preload="metadata" controls src="ulm-8-motion.mp4"></video>
+<div class="files"><h3>ЮЛМ 8</h3><button hidden class="play" aria-controls="film-8">Смотреть</button><a href="ulm-8-motion.mp4" download aria-label="Скачать ЮЛМ 8 в MP4">MP4</a><a href="ulm-8-motion.svg" download aria-label="Скачать анимацию ЮЛМ 8 в SVG">SVG</a></div></figure></div><div class="jump"><a href="#ulm">ЮЛМ 12, 13, 14</a><a href="#sk">СК 7, 8, 9</a></div></div><section id="ulm"><div class="topline"><h2>ЮЛ-ком Медиа</h2><p>Во всех вариантах сохранены дуги и красный сегмент исходного знака 3Б.1. Меняется только начертание букв.</p></div><div class="tools" hidden><div><button class="bg" aria-pressed="true">Светлый фон</button><button class="bg" aria-pressed="false">Тёмный фон</button></div><b>Нажмите на знак для сравнения</b><button class="size" aria-pressed="false">Малый размер</button></div><div class="row fresh"><article id="ulm-12" data-key="ulm-12"><a class="art" href="ulm-12.svg" aria-label="Сравнить ЮЛМ 12"><img src="ulm-12.svg" alt="ЮЛМ 12"></a>
+<div class="files"><h3>ЮЛМ 12</h3><a href="ulm-12.svg" download>SVG</a></div><p>Красная точка в центре «Ю» перекликается с красным сегментом на орбите.</p></article>
+<article id="ulm-13" data-key="ulm-13"><a class="art" href="ulm-13.svg" aria-label="Сравнить ЮЛМ 13"><img src="ulm-13.svg" alt="ЮЛМ 13"></a>
+<div class="files"><h3>ЮЛМ 13</h3><a href="ulm-13.svg" download>SVG</a></div><p>Нижняя дуга «Ю» переходит в «Л» и дальше в «М». Штрих везде одной толщины, концы скруглены.</p></article>
+<article id="ulm-14" data-key="ulm-14"><a class="art" href="ulm-14.svg" aria-label="Сравнить ЮЛМ 14"><img src="ulm-14.svg" alt="ЮЛМ 14"></a>
+<div class="files"><h3>ЮЛМ 14</h3><a href="ulm-14.svg" download>SVG</a></div><p>Тонкий просвет повторяет рисунок букв. Внутри «Ю» он замыкается в кольцо.</p></article>
+</div><div class="row"><article id="ulm-4" data-key="ulm-4"><a class="art" href="ulm-4.svg" aria-label="Сравнить ЮЛМ 4"><img src="ulm-4.svg" alt="ЮЛМ 4"></a>
+<div class="files"><h3>ЮЛМ 4</h3><a href="ulm-4.svg" download>SVG</a></div><p>Круглая «Ю», мягкая вершина «Л» и неглубокая выемка в «М».</p></article>
+<article id="ulm-5" data-key="ulm-5"><a class="art" href="ulm-5.svg" aria-label="Сравнить ЮЛМ 5"><img src="ulm-5.svg" alt="ЮЛМ 5"></a>
+<div class="files"><h3>ЮЛМ 5</h3><a href="ulm-5.svg" download>SVG</a></div><p>Скруглённые углы «Ю» повторяются в сгибах «Л» и «М».</p></article>
+<article id="ulm-6" data-key="ulm-6"><a class="art" href="ulm-6.svg" aria-label="Сравнить ЮЛМ 6"><img src="ulm-6.svg" alt="ЮЛМ 6"></a>
+<div class="files"><h3>ЮЛМ 6</h3><a href="ulm-6.svg" download>SVG</a></div><p>У «Л» прямая верхняя перекладина и загнутый левый штрих.</p></article>
+<article id="ulm-7" data-key="ulm-7"><a class="art" href="ulm-7.svg" aria-label="Сравнить ЮЛМ 7"><img src="ulm-7.svg" alt="ЮЛМ 7"></a>
+<div class="files"><h3>ЮЛМ 7</h3><a href="ulm-7.svg" download>SVG</a></div><p>Стойки наклонены вправо по ходу верхней дуги.</p></article>
+<article id="ulm-8" data-key="ulm-8"><a class="art" href="ulm-8.svg" aria-label="Сравнить ЮЛМ 8"><img src="ulm-8.svg" alt="ЮЛМ 8"></a>
+<div class="files"><h3>ЮЛМ 8</h3><a class="motion-link" aria-label="Анимация ЮЛМ 8" href="#film-8">Анимация</a><a href="ulm-8.svg" download>SVG</a></div><p>Тонкие поперечные штрихи и овальный просвет в «Ю».</p></article>
+<article id="ulm-9" data-key="ulm-9"><a class="art" href="ulm-9.svg" aria-label="Сравнить ЮЛМ 9"><img src="ulm-9.svg" alt="ЮЛМ 9"></a>
+<div class="files"><h3>ЮЛМ 9</h3><a href="ulm-9.svg" download>SVG</a></div><p>Грани «Ю» и диагонали «М» встречаются под одним углом.</p></article>
+<article id="ulm-10" data-key="ulm-10"><a class="art" href="ulm-10.svg" aria-label="Сравнить ЮЛМ 10"><img src="ulm-10.svg" alt="ЮЛМ 10"></a>
+<div class="files"><h3>ЮЛМ 10</h3><a class="motion-link" aria-label="Анимация ЮЛМ 10" href="#film-10">Анимация</a><a href="ulm-10.svg" download>SVG</a></div><p>Правая ножка «Л» плавно переходит в основание «М».</p></article>
+<article id="ulm-11" data-key="ulm-11"><a class="art" href="ulm-11.svg" aria-label="Сравнить ЮЛМ 11"><img src="ulm-11.svg" alt="ЮЛМ 11"></a>
+<div class="files"><h3>ЮЛМ 11</h3><a href="ulm-11.svg" download>SVG</a></div><p>Чуть вогнутые стойки «Ю» и «М» расширяются к концам.</p></article>
+</div><details><summary>Исходный знак 3Б.1 и три предыдущих начертания</summary><div class="row"><article id="ulm-3b1" data-key="ulm-3b1"><a class="art" href="ulm-3b1.svg" aria-label="Сравнить ЮЛМ 3Б.1"><img src="ulm-3b1.svg" alt="ЮЛМ 3Б.1"></a>
+<div class="files"><h3>ЮЛМ 3Б.1</h3><a href="ulm-3b1.svg" download>SVG</a></div><p></p></article>
+<article id="ulm-1" data-key="ulm-1"><a class="art" href="ulm-1.svg" aria-label="Сравнить ЮЛМ 1"><img src="ulm-1.svg" alt="ЮЛМ 1"></a>
+<div class="files"><h3>ЮЛМ 1</h3><a href="ulm-1.svg" download>SVG</a></div><p></p></article>
+<article id="ulm-2" data-key="ulm-2"><a class="art" href="ulm-2.svg" aria-label="Сравнить ЮЛМ 2"><img src="ulm-2.svg" alt="ЮЛМ 2"></a>
+<div class="files"><h3>ЮЛМ 2</h3><a href="ulm-2.svg" download>SVG</a></div><p></p></article>
+<article id="ulm-3" data-key="ulm-3"><a class="art" href="ulm-3.svg" aria-label="Сравнить ЮЛМ 3"><img src="ulm-3.svg" alt="ЮЛМ 3"></a>
+<div class="files"><h3>ЮЛМ 3</h3><a href="ulm-3.svg" download>SVG</a></div><p></p></article>
 </div></details></section>
-<section id="sk" class="dark"><div class="topline"><h2>Связь Коннект</h2><p>Один шрифт и одна рамка. Сравните базовый знак и пять вариантов с кабелем. На тёмном фоне подпись остаётся белой.</p></div>
-<aside><a href="svyaz-original.png"><img src="svyaz-original.png" alt="Исходный логотип Связь Connect с сайта компании"></a><div><a class="link" href="https://svyazconnect.ru/">Исходный знак на сайте компании</a><p>В первой «С» виден ступенчатый вырез. Из него вдоль букв тянется тонкая полоса цвета фона. Просветы складываются в линию кабеля.</p></div></aside><div class="tools" hidden><div><button class="bg" aria-pressed="false">Светлый фон</button><button class="bg" aria-pressed="true">Тёмный фон</button></div><b>Нажмите на знак для сравнения</b><button class="size" aria-pressed="false">Малый размер</button></div><div class="row"><article id="sk-1" data-key="sk-1"><a class="art" href="sk-1-dark.svg" aria-label="Сравнить СК 1 · Контур"><img src="sk-1-dark.svg" alt="СК 1 · Контур"></a>
-<div class="files"><h3>СК 1 · Контур</h3><a href="sk-1-dark.svg" download>SVG</a></div><p>Голубая монограмма в рамке и цельное название.</p></article>
-<article id="sk-axis" data-key="sk-axis"><a class="art" href="sk-axis-dark.svg" aria-label="Сравнить СК 2 · Сквозной просвет"><img src="sk-axis-dark.svg" alt="СК 2 · Сквозной просвет"></a>
-<div class="files"><h3>СК 2 · Сквозной просвет</h3><a href="sk-axis-dark.svg" download>SVG</a></div><p>Узкий горизонтальный просвет проходит через оба слова. У первой «С» виден ступенчатый разъём.</p></article>
-<article id="sk-link" data-key="sk-link"><a class="art" href="sk-link-dark.svg" aria-label="Сравнить СК 3 · От знака к слову"><img src="sk-link-dark.svg" alt="СК 3 · От знака к слову"></a>
-<div class="files"><h3>СК 3 · От знака к слову</h3><a href="sk-link-dark.svg" download>SVG</a></div><p>Кабель проходит через монограмму и слово «Связь». «Коннект» остаётся цельным.</p></article>
-<article id="sk-port" data-key="sk-port"><a class="art" href="sk-port-dark.svg" aria-label="Сравнить СК 4 · Разъём"><img src="sk-port-dark.svg" alt="СК 4 · Разъём"></a>
-<div class="files"><h3>СК 4 · Разъём</h3><a href="sk-port-dark.svg" download>SVG</a></div><p>Кабель виден только в монограмме. Ступенчатый вырез обозначает вход в «С».</p></article>
-<article id="sk-wave" data-key="sk-wave"><a class="art" href="sk-wave-dark.svg" aria-label="Сравнить СК 5 · Волна"><img src="sk-wave-dark.svg" alt="СК 5 · Волна"></a>
-<div class="files"><h3>СК 5 · Волна</h3><a href="sk-wave-dark.svg" download>SVG</a></div><p>Линия плавно поднимается от нижней части первого слова к верхней части второго.</p></article>
-<article id="sk-splice" data-key="sk-splice"><a class="art" href="sk-splice-dark.svg" aria-label="Сравнить СК 6 · Три волокна"><img src="sk-splice-dark.svg" alt="СК 6 · Три волокна"></a>
-<div class="files"><h3>СК 6 · Три волокна</h3><a href="sk-splice-dark.svg" download>SVG</a></div><p>Три голубые нити выходят из «С» и сходятся на стойке «К».</p></article>
+<section id="sk" class="dark"><div class="topline"><h2>Связь Коннект</h2><p>Восемь вариантов с кабелем и исходная монограмма в рамке. Шрифт названия сохранён. На тёмном фоне подпись остаётся белой.</p></div>
+<aside><a href="svyaz-original.png"><img src="svyaz-original.png" alt="Исходный логотип Связь Connect с сайта компании"></a><div><a class="link" href="https://svyazconnect.ru/">Исходный знак на сайте компании</a><p>В первой «С» виден ступенчатый вырез. Из него вдоль букв тянется тонкая полоса цвета фона. Просветы складываются в линию кабеля.</p></div></aside><div class="tools" hidden><div><button class="bg" aria-pressed="false">Светлый фон</button><button class="bg" aria-pressed="true">Тёмный фон</button></div><b>Нажмите на знак для сравнения</b><button class="size" aria-pressed="false">Малый размер</button></div><div class="row fresh"><article id="sk-7" data-key="sk-7"><a class="art" href="sk-7-dark.svg" aria-label="Сравнить СК 7"><img src="sk-7-dark.svg" alt="СК 7"></a>
+<div class="files"><h3>СК 7</h3><a href="sk-7-dark.svg" download>SVG</a></div><p>Рамка переходит в кабель и входит в «К» между диагоналями. У свободного конца рамки стоит точка.</p></article>
+<article id="sk-8" data-key="sk-8"><a class="art" href="sk-8-dark.svg" aria-label="Сравнить СК 8"><img src="sk-8-dark.svg" alt="СК 8"></a>
+<div class="files"><h3>СК 8</h3><a href="sk-8-dark.svg" download>SVG</a></div><p>Три оптических волокна образуют букву «С». На верхнем конце каждого виден круглый срез.</p></article>
+<article id="sk-9" data-key="sk-9"><a class="art" href="sk-9-dark.svg" aria-label="Сравнить СК 9"><img src="sk-9-dark.svg" alt="СК 9"></a>
+<div class="files"><h3>СК 9</h3><a href="sk-9-dark.svg" download>SVG</a></div><p>Кабель от «С» делится на две ветви у стойки «К». Снизу обе буквы соединяет одна дуга.</p></article>
+</div><div class="row"><article id="sk-1" data-key="sk-1"><a class="art" href="sk-1-dark.svg" aria-label="Сравнить СК 1"><img src="sk-1-dark.svg" alt="СК 1"></a>
+<div class="files"><h3>СК 1</h3><a href="sk-1-dark.svg" download>SVG</a></div><p>Голубая монограмма в рамке и цельное название.</p></article>
+<article id="sk-axis" data-key="sk-axis"><a class="art" href="sk-axis-dark.svg" aria-label="Сравнить СК 2"><img src="sk-axis-dark.svg" alt="СК 2"></a>
+<div class="files"><h3>СК 2</h3><a href="sk-axis-dark.svg" download>SVG</a></div><p>Узкий горизонтальный просвет проходит через оба слова. У первой «С» виден ступенчатый разъём.</p></article>
+<article id="sk-link" data-key="sk-link"><a class="art" href="sk-link-dark.svg" aria-label="Сравнить СК 3"><img src="sk-link-dark.svg" alt="СК 3"></a>
+<div class="files"><h3>СК 3</h3><a href="sk-link-dark.svg" download>SVG</a></div><p>Кабель проходит через монограмму и слово «Связь». «Коннект» остаётся цельным.</p></article>
+<article id="sk-port" data-key="sk-port"><a class="art" href="sk-port-dark.svg" aria-label="Сравнить СК 4"><img src="sk-port-dark.svg" alt="СК 4"></a>
+<div class="files"><h3>СК 4</h3><a href="sk-port-dark.svg" download>SVG</a></div><p>Кабель виден только в монограмме. Ступенчатый вырез обозначает вход в «С».</p></article>
+<article id="sk-wave" data-key="sk-wave"><a class="art" href="sk-wave-dark.svg" aria-label="Сравнить СК 5"><img src="sk-wave-dark.svg" alt="СК 5"></a>
+<div class="files"><h3>СК 5</h3><a href="sk-wave-dark.svg" download>SVG</a></div><p>Линия плавно поднимается от нижней части первого слова к верхней части второго.</p></article>
+<article id="sk-splice" data-key="sk-splice"><a class="art" href="sk-splice-dark.svg" aria-label="Сравнить СК 6"><img src="sk-splice-dark.svg" alt="СК 6"></a>
+<div class="files"><h3>СК 6</h3><a href="sk-splice-dark.svg" download>SVG</a></div><p>Три голубые нити выходят из «С» и сходятся на стойке «К».</p></article>
 </div></section>
 <footer><a href="../">К макетам сайтов</a><a href="selection.zip" download>Все варианты в SVG</a></footer>
 <dialog aria-labelledby="cap">
 <div class="files"><h3 id="cap"></h3><button id="leave">Закрыть ×</button></div>
-<div class="art"><img id="large" alt=""></div>
+<div class="art"><img id="large" alt=""></div><p id="note"></p>
 <div class="tools"><button id="back" aria-label="Предыдущий вариант">← Назад</button><select aria-label="Вариант логотипа"></select><button id="next">Далее →</button></div>
 <div class="tools"><button id="compare" aria-pressed="false">Сравнить с исходным</button><button id="tone">Сменить фон</button><a id="download" href="#" download>Скачать SVG</a></div></dialog>
 <script>
@@ -108,6 +149,7 @@ function refresh(){
   dialog.classList.toggle('dark',dark)
   dialog.classList.toggle('sk',sk)
   document.querySelector('#cap').textContent=name
+  document.querySelector('#note').textContent=item.querySelector('p').textContent
   document.querySelector('#large').src=src
   document.querySelector('#large').alt=name
   document.querySelector('#download').href=src
@@ -115,7 +157,7 @@ function refresh(){
   compare.disabled=all[current]===base
   compare.textContent=original?'Вернуть вариант':(sk?'Сравнить с СК 1':'Сравнить с 3Б.1')
   compare.setAttribute('aria-pressed',String(original))
-  select.value=String(current)
+  select.value=String(original&&all.includes(base)?all.indexOf(base):current)
 }
 function show(i){current=(i+all.length)%all.length;original=false;refresh()}
 select.onchange=()=>show(Number(select.value))
@@ -135,7 +177,7 @@ for(const section of document.querySelectorAll('section')){
     for(const card of cards){
       const src=card.dataset.key+(i?'-dark':'')+'.svg'
       card.querySelector('img').src=src
-      card.querySelectorAll('a').forEach(a=>a.href=src)
+      card.querySelectorAll('a.art, a[download]').forEach(a=>a.href=src)
     }
   })
   const size=section.querySelector('.size')
@@ -151,5 +193,37 @@ for(const section of document.querySelectorAll('section')){
     show(all.indexOf(card))
     dialog.showModal()
   }
+}
+const videos=[...document.querySelectorAll('video')]
+const repeat=document.getElementById('repeat')
+const seen=new Set()
+function play(v){
+  seen.add(v)
+  v.play().catch(()=>{v.controls=true})
+}
+function restart(v){v.currentTime=0;play(v)}
+repeat.hidden=false
+repeat.onclick=()=>videos.forEach(restart)
+const auto=!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window
+const observer=auto&&new IntersectionObserver(es=>{
+  for(const entry of es){
+    const v=entry.target
+    if(entry.intersectionRatio>=.7&&!seen.has(v))play(v)
+  }
+},{threshold:[0,.7]})
+for(const v of videos){
+  const button=v.parentNode.querySelector('.play')
+  button.hidden=false
+  v.controls=false
+  button.onclick=()=>v.paused?(v.ended?restart(v):play(v)):v.pause()
+  v.onclick=()=>{if(!v.controls)button.click()}
+  v.onplay=()=>{button.classList.add('on');button.textContent='Пауза'}
+  v.onpause=()=>{button.classList.remove('on');button.textContent=v.ended?'Повторить':'Продолжить'}
+  v.onended=()=>{button.classList.remove('on');button.textContent='Повторить'}
+  if(auto)observer.observe(v)
+}
+for(const a of document.querySelectorAll('.motion-link'))a.onclick=()=>{
+  const v=document.querySelector(a.hash)
+  restart(v)
 }
 </script></body></html>
